@@ -116,14 +116,12 @@ Every push to `main` builds the app on GitHub Actions. A tag such as `v1.1.0` pu
 
 ## How this was built
 
-I wrote this app with AI coding assistance (Claude). I decided what it needed to do, tested it on a
-Keysight DSO6104A with a function generator, and checked the timing and coincidence results against
-the scope's own measurements. Bugs are on me.
+This app was written by Claude (Anthropic's AI). I described what my lab needed it to do and tested it on a Keysight DSO6104A with a function generator. I did not write the code myself.
 
 ## License and credits
 
 MIT License. See [LICENSE](LICENSE).
-Created by **Alex G. Gauthier**.
+Maintained by **Alex G. Gauthier** (code written by Claude).
 Bundled fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/),
 both under the SIL Open Font License (see `assets/fonts`).
 
