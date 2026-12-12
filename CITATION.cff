@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "InfiniiVision-DAQ: Automated Oscilloscope Data Acquisition"
+authors:
+  - family-names: "Gauthier"
+    given-names: "Alex G."
+type: software
+repository-code: "https://github.com/Alex-G-Gauthier/Automated-Oscilloscope-DAQ"
+date-released: "2026-12-08"
+license: MIT

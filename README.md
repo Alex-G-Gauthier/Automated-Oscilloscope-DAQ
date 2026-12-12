@@ -114,6 +114,12 @@ python main.py
 Tests use the simulated scope: `pytest -q tests`.
 Every push to `main` builds the app on GitHub Actions. A tag such as `v1.1.0` publishes the zip as a release.
 
+## How this was built
+
+I wrote this app with AI coding assistance (Claude). I decided what it needed to do, tested it on a
+Keysight DSO6104A with a function generator, and checked the timing and coincidence results against
+the scope's own measurements. Bugs are on me.
+
 ## License and credits
 
 MIT License. See [LICENSE](LICENSE).
